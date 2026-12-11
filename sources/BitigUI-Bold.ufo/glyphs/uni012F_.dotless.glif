@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni012F.dotless" format="2">
+  <advance width="374"/>
+  <anchor x="190" y="762" name="top"/>
+  <anchor x="190" y="692" name="ring"/>
+  <anchor x="190" y="-44" name="bottom"/>
+  <anchor x="190" y="60" name="cedilla"/>
+  <anchor x="190" y="0" name="ogonek"/>
+  <anchor x="190" y="716" name="dot"/>
+  <outline>
+    <component base="dotlessi" xOffset="10"/>
+    <component base="ogonekcomb" xOffset="190" yOffset="-60"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

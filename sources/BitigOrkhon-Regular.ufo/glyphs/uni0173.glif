@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0173" format="2">
+  <advance width="619"/>
+  <unicode hex="0173"/>
+  <outline>
+    <component base="uni0075"/>
+    <component base="ogonekcomb" xOffset="390" yOffset="-46"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlautcomb" format="2">
+  <unicode hex="030B"/>
+  <anchor x="0" y="155" name="stack"/>
+  <anchor x="0" y="-105" name="_top"/>
+  <anchor x="0" y="-7" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="-61" y="115" type="line"/>
+      <point x="-107" y="107" type="line"/>
+      <point x="-236" y="84" type="line"/>
+      <point x="-220" y="-7" type="line"/>
+      <point x="-174" y="1" type="line"/>
+      <point x="-45" y="23" type="line"/>
+    </contour>
+    <contour>
+      <point x="220" y="115" type="line"/>
+      <point x="174" y="107" type="line"/>
+      <point x="45" y="84" type="line"/>
+      <point x="61" y="-7" type="line"/>
+      <point x="107" y="1" type="line"/>
+      <point x="236" y="23" type="line"/>
+    </contour>
+  </outline>
+</glyph>

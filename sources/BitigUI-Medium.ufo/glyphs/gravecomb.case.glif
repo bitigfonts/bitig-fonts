@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb.case" format="2">
+  <anchor x="0" y="192" name="stack"/>
+  <anchor x="0" y="6" name="_top"/>
+  <anchor x="0" y="-16" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="-59" y="34" type="line"/>
+      <point x="70" y="-16" type="line"/>
+      <point x="109" y="83" type="line"/>
+      <point x="59" y="102" type="line"/>
+      <point x="-70" y="152" type="line"/>
+      <point x="-109" y="53" type="line"/>
+    </contour>
+  </outline>
+</glyph>

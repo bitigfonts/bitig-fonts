@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringcomb.case" format="2">
+  <anchor x="0" y="334" name="stack"/>
+  <anchor x="0" y="-5" name="_ring"/>
+  <anchor x="0" y="-5" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="0" y="-5" type="line"/>
+      <point x="305" y="136" type="line"/>
+      <point x="305" y="153" type="line"/>
+      <point x="0" y="294" type="line"/>
+      <point x="-305" y="153" type="line"/>
+      <point x="-305" y="136" type="line"/>
+    </contour>
+    <contour>
+      <point x="0" y="102" type="line"/>
+      <point x="-93" y="144" type="line"/>
+      <point x="0" y="187" type="line"/>
+      <point x="93" y="144" type="line"/>
+    </contour>
+  </outline>
+</glyph>

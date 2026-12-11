@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni00DB" format="2">
+  <advance width="709"/>
+  <unicode hex="00DB"/>
+  <outline>
+    <component base="uni0055"/>
+    <component base="circumflexcomb.case" xOffset="355" yOffset="774"/>
+  </outline>
+</glyph>

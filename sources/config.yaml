@@ -1,0 +1,23 @@
+# Copyright (c) 2026 Zhalel Nurushev. MIT License (see LICENSE-MIT.txt).
+sources:
+  - BitigMonument-Black.ufo
+  - BitigMonument-Bold.ufo
+  - BitigMonument-Medium.ufo
+  - BitigOrkhon-Bold.ufo
+  - BitigOrkhon-Light.ufo
+  - BitigOrkhon-Medium.ufo
+  - BitigOrkhon-Regular.ufo
+  - BitigOrkhon-Semibold.ufo
+  - BitigUI-Bold.ufo
+  - BitigUI-Medium.ufo
+  - BitigUI-Regular.ufo
+outputDir: ../fonts
+buildVariable: false
+buildStatic: true
+buildOTF: false
+buildTTF: true
+buildWebfont: true
+autohintTTF: false            # the fonts are distributed unhinted
+removeOutlineOverlaps: false  # outlines are final: no boolean operations on Stone Carving geometry
+flattenComponents: false      # keep the component structure of the sources
+decomposeTransformedComponents: false

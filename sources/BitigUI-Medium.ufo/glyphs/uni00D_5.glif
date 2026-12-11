@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni00D5" format="2">
+  <advance width="760"/>
+  <unicode hex="00D5"/>
+  <outline>
+    <component base="uni004F"/>
+    <component base="tildecomb.case" xOffset="374" yOffset="827"/>
+  </outline>
+</glyph>

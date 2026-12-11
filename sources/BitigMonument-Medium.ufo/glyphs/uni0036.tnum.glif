@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0036.tnum" format="2">
+  <advance width="947"/>
+  <outline>
+    <contour>
+      <point x="570" y="725" type="line"/>
+      <point x="129" y="301" type="line"/>
+      <point x="480" y="-22" type="line"/>
+      <point x="847" y="317" type="line"/>
+      <point x="506" y="491" type="line"/>
+      <point x="723" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="480" y="146" type="line"/>
+      <point x="316" y="298" type="line"/>
+      <point x="434" y="389" type="line"/>
+      <point x="632" y="287" type="line"/>
+    </contour>
+  </outline>
+</glyph>

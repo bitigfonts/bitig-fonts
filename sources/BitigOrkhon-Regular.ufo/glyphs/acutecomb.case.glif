@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb.case" format="2">
+  <anchor x="0" y="206" name="stack"/>
+  <anchor x="0" y="-18" name="_top"/>
+  <anchor x="0" y="-18" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="14" y="140" type="line"/>
+      <point x="-104" y="57" type="line"/>
+      <point x="-51" y="-18" type="line"/>
+      <point x="-14" y="8" type="line"/>
+      <point x="104" y="91" type="line"/>
+      <point x="51" y="166" type="line"/>
+    </contour>
+  </outline>
+</glyph>

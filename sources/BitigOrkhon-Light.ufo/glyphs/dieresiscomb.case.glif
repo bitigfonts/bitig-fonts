@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb.case" format="2">
+  <anchor x="0" y="158" name="stack"/>
+  <anchor x="0" y="0" name="_top"/>
+  <anchor x="0" y="0" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="-159" y="118" type="line"/>
+      <point x="-159" y="79" type="line"/>
+      <point x="-159" y="0" type="line"/>
+      <point x="-81" y="0" type="line"/>
+      <point x="-81" y="39" type="line"/>
+      <point x="-81" y="118" type="line"/>
+    </contour>
+    <contour>
+      <point x="81" y="118" type="line"/>
+      <point x="81" y="79" type="line"/>
+      <point x="81" y="0" type="line"/>
+      <point x="159" y="0" type="line"/>
+      <point x="159" y="39" type="line"/>
+      <point x="159" y="118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.short" format="2">
+  <advance width="450"/>
+  <outline>
+    <contour>
+      <point x="294" y="796" type="line"/>
+      <point x="13" y="796" type="line"/>
+      <point x="13" y="640" type="line"/>
+      <point x="138" y="640" type="line"/>
+      <point x="138" y="108" type="line"/>
+      <point x="341" y="-30" type="line"/>
+      <point x="428" y="99" type="line"/>
+      <point x="294" y="190" type="line"/>
+    </contour>
+  </outline>
+</glyph>

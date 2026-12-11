@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni041B" format="2">
+  <advance width="677"/>
+  <unicode hex="041B"/>
+  <anchor x="310" y="788" name="top"/>
+  <anchor x="310" y="788" name="ring"/>
+  <anchor x="310" y="-28" name="bottom"/>
+  <anchor x="310" y="541" name="cedilla"/>
+  <anchor x="520" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="226" y="760" type="line"/>
+      <point x="40" y="16" type="line"/>
+      <point x="156" y="-13" type="line"/>
+      <point x="171" y="45" type="line"/>
+      <point x="319" y="640" type="line"/>
+      <point x="380" y="640" type="line"/>
+      <point x="461" y="-7" type="line"/>
+      <point x="580" y="8" type="line"/>
+      <point x="572" y="67" type="line"/>
+      <point x="486" y="760" type="line"/>
+    </contour>
+  </outline>
+</glyph>

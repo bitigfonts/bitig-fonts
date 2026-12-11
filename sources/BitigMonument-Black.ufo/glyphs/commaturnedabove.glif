@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabove" format="2">
+  <anchor x="0" y="160" name="stack"/>
+  <anchor x="0" y="-100" name="_top"/>
+  <anchor x="0" y="-12" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="10" y="106" type="line"/>
+      <point x="-82" y="77" type="line"/>
+      <point x="-54" y="-12" type="line"/>
+      <point x="-10" y="2" type="line"/>
+      <point x="82" y="31" type="line"/>
+      <point x="54" y="120" type="line"/>
+    </contour>
+  </outline>
+</glyph>

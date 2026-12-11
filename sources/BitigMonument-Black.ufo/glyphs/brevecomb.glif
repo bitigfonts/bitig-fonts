@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb" format="2">
+  <unicode hex="0306"/>
+  <anchor x="0" y="149" name="stack"/>
+  <anchor x="0" y="-111" name="_top"/>
+  <anchor x="0" y="0" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="0" y="93" type="line"/>
+      <point x="-167" y="109" type="line"/>
+      <point x="-176" y="17" type="line"/>
+      <point x="-129" y="12" type="line"/>
+      <point x="0" y="0" type="line"/>
+      <point x="176" y="17" type="line"/>
+      <point x="167" y="109" type="line"/>
+      <point x="120" y="105" type="line"/>
+    </contour>
+  </outline>
+</glyph>

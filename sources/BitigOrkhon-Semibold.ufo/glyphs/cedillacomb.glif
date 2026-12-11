@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedillacomb" format="2">
+  <unicode hex="0327"/>
+  <anchor x="0" y="56" name="_cedilla"/>
+  <outline>
+    <contour>
+      <point x="-56" y="-40" type="line"/>
+      <point x="-116" y="-72" type="line"/>
+      <point x="-64" y="-172" type="line"/>
+      <point x="-14" y="-146" type="line"/>
+      <point x="165" y="-52" type="line"/>
+      <point x="165" y="-51" type="line"/>
+      <point x="56" y="16" type="line"/>
+      <point x="56" y="113" type="line"/>
+      <point x="-56" y="113" type="line"/>
+      <point x="-56" y="56" type="line"/>
+    </contour>
+  </outline>
+</glyph>

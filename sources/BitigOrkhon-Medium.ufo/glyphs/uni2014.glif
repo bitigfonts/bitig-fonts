@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2014" format="2">
+  <advance width="902"/>
+  <unicode hex="2014"/>
+  <outline>
+    <contour>
+      <point x="771" y="426" type="line"/>
+      <point x="78" y="426" type="line"/>
+      <point x="78" y="320" type="line"/>
+      <point x="131" y="320" type="line"/>
+      <point x="824" y="320" type="line"/>
+      <point x="824" y="426" type="line"/>
+    </contour>
+  </outline>
+</glyph>

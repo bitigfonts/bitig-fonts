@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonekcomb" format="2">
+  <unicode hex="0328"/>
+  <anchor x="0" y="94" name="_ogonek"/>
+  <outline>
+    <contour>
+      <point x="70" y="34" type="line"/>
+      <point x="70" y="156" type="line"/>
+      <point x="-70" y="156" type="line"/>
+      <point x="-70" y="86" type="line"/>
+      <point x="-70" y="69" type="line"/>
+      <point x="-198" y="-6" type="line"/>
+      <point x="-194" y="-40" type="line"/>
+      <point x="69" y="-112" type="line"/>
+      <point x="107" y="24" type="line"/>
+    </contour>
+  </outline>
+</glyph>

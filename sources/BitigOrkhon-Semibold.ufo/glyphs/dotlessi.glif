@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessi" format="2">
+  <advance width="344"/>
+  <unicode hex="0131"/>
+  <anchor x="172" y="624" name="top"/>
+  <anchor x="172" y="589" name="ring"/>
+  <anchor x="172" y="-28" name="bottom"/>
+  <anchor x="172" y="56" name="cedilla"/>
+  <anchor x="172" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="116" y="504" type="line"/>
+      <point x="116" y="0" type="line"/>
+      <point x="229" y="0" type="line"/>
+      <point x="229" y="56" type="line"/>
+      <point x="229" y="561" type="line"/>
+      <point x="116" y="561" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb.case" format="2">
+  <anchor x="0" y="198" name="stack"/>
+  <anchor x="0" y="-16" name="_top"/>
+  <anchor x="0" y="-16" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="-46" y="148" type="line"/>
+      <point x="-198" y="64" type="line"/>
+      <point x="-154" y="-16" type="line"/>
+      <point x="-114" y="6" type="line"/>
+      <point x="-46" y="43" type="line"/>
+      <point x="46" y="-6" type="line"/>
+      <point x="198" y="77" type="line"/>
+      <point x="154" y="158" type="line"/>
+      <point x="114" y="136" type="line"/>
+      <point x="46" y="98" type="line"/>
+    </contour>
+  </outline>
+</glyph>

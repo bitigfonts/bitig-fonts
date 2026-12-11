@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04B1" format="2">
+  <advance width="524"/>
+  <unicode hex="04B1"/>
+  <anchor x="258" y="624" name="top"/>
+  <anchor x="258" y="539" name="ring"/>
+  <anchor x="258" y="-188" name="bottom"/>
+  <anchor x="258" y="-100" name="cedilla"/>
+  <anchor x="370" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="318" y="-160" type="line"/>
+      <point x="318" y="-100" type="line"/>
+      <point x="318" y="32" type="line"/>
+      <point x="430" y="32" type="line"/>
+      <point x="430" y="152" type="line"/>
+      <point x="370" y="152" type="line"/>
+      <point x="318" y="152" type="line"/>
+      <point x="318" y="250" type="line"/>
+      <point x="501" y="525" type="line"/>
+      <point x="401" y="591" type="line"/>
+      <point x="368" y="541" type="line"/>
+      <point x="258" y="376" type="line"/>
+      <point x="114" y="591" type="line"/>
+      <point x="15" y="525" type="line"/>
+      <point x="48" y="475" type="line"/>
+      <point x="198" y="250" type="line"/>
+      <point x="198" y="152" type="line"/>
+      <point x="86" y="152" type="line"/>
+      <point x="86" y="32" type="line"/>
+      <point x="146" y="32" type="line"/>
+      <point x="198" y="32" type="line"/>
+      <point x="198" y="-160" type="line"/>
+    </contour>
+  </outline>
+</glyph>

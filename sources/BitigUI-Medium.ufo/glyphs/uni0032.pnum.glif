@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0032.pnum" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="202" y="746" type="line"/>
+      <point x="47" y="599" type="line"/>
+      <point x="120" y="522" type="line"/>
+      <point x="158" y="558" type="line"/>
+      <point x="245" y="640" type="line"/>
+      <point x="423" y="640" type="line"/>
+      <point x="493" y="574" type="line"/>
+      <point x="493" y="507" type="line"/>
+      <point x="19" y="24" type="line"/>
+      <point x="29" y="0" type="line"/>
+      <point x="599" y="0" type="line"/>
+      <point x="599" y="106" type="line"/>
+      <point x="546" y="106" type="line"/>
+      <point x="248" y="106" type="line"/>
+      <point x="599" y="463" type="line"/>
+      <point x="599" y="620" type="line"/>
+      <point x="465" y="746" type="line"/>
+    </contour>
+  </outline>
+</glyph>

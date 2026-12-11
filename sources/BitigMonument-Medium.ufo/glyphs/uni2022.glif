@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2022" format="2">
+  <advance width="407"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="203" y="456" type="line"/>
+      <point x="45" y="334" type="line"/>
+      <point x="203" y="212" type="line"/>
+      <point x="362" y="334" type="line"/>
+    </contour>
+  </outline>
+</glyph>

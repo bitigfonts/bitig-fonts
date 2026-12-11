@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotlessj" format="2">
+  <advance width="425"/>
+  <unicode hex="0237"/>
+  <anchor x="243" y="722" name="top"/>
+  <anchor x="243" y="692" name="ring"/>
+  <anchor x="157" y="-190" name="bottom"/>
+  <anchor x="157" y="-90" name="cedilla"/>
+  <anchor x="243" y="0" name="ogonek"/>
+  <anchor x="243" y="716" name="dot"/>
+  <outline>
+    <contour>
+      <point x="303" y="-76" type="line"/>
+      <point x="303" y="616" type="line"/>
+      <point x="183" y="616" type="line"/>
+      <point x="183" y="556" type="line"/>
+      <point x="183" y="4" type="line"/>
+      <point x="12" y="-68" type="line"/>
+      <point x="58" y="-179" type="line"/>
+      <point x="113" y="-155" type="line"/>
+    </contour>
+  </outline>
+</glyph>

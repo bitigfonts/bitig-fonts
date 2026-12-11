@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb" format="2">
+  <unicode hex="030C"/>
+  <anchor x="0" y="225" name="stack"/>
+  <anchor x="0" y="16" name="_top"/>
+  <anchor x="0" y="-40" name="_stack"/>
+  <outline>
+    <contour>
+      <point x="0" y="132" type="line"/>
+      <point x="-34" y="185" type="line"/>
+      <point x="-111" y="136" type="line"/>
+      <point x="-87" y="97" type="line"/>
+      <point x="0" y="-40" type="line"/>
+      <point x="111" y="136" type="line"/>
+      <point x="34" y="185" type="line"/>
+      <point x="9" y="147" type="line"/>
+    </contour>
+  </outline>
+</glyph>
