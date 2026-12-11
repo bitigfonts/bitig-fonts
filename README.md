@@ -48,6 +48,7 @@ Copyright (c) 2026, Zhalel Nurushev.
 |---|---|
 | Fonts (`fonts/ttf`, `fonts/webfonts`) and font sources (`sources/*.ufo`) | SIL Open Font License, Version 1.1, with Reserved Font Name "Bitig" — [OFL.txt](OFL.txt) |
 | Build and check scripts and build configuration (`sources/build.sh`, `sources/config.yaml`, `sources/add_stat.py`, `scripts/check_outlines.py`) | MIT License — [LICENSE-MIT.txt](LICENSE-MIT.txt) |
+| Documentation (`*.md`, `documentation/`) | Creative Commons Attribution 4.0 International (CC BY 4.0) — [LICENSE-DOCS.txt](LICENSE-DOCS.txt) |
 
 The build tools installed from `requirements.txt` are third-party software under their own licenses and are not
 part of this repository.
